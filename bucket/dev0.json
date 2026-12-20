@@ -1,12 +1,12 @@
 {
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "Lightweight, Docker-free local dev workbench for Windows (Nginx, PHP, MySQL, Postgres, Redis, Mailpit, SSH/SFTP, DB, HTTP & PR/MR inbox).",
   "homepage": "https://github.com/dev0hq/dev0",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/dev0hq/dev0/releases/download/v1.1.0/dev0-v1.1.0-windows-amd64.exe#/dev0.exe",
-      "hash": "aac4fe590da74992f2932b05d358cfea9cda00291fb1b4f0bfb387a22e5623c8"
+      "url": "https://github.com/dev0hq/dev0/releases/download/v1.2.0/dev0-v1.2.0-windows-amd64.exe#/dev0.exe",
+      "hash": "26181c4f1abb223390344ff2e4b8f30c06eaa0a9b58cbe0e0d55015fef901254"
     }
   },
   "bin": "dev0.exe",
