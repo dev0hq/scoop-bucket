@@ -1,16 +1,16 @@
 {
-  "version": "2.0.0",
+  "version": "3.0.0",
   "description": "Lightweight, Docker-free local dev workbench for Windows (Nginx, PHP, MySQL, Postgres, Redis, Mailpit, SSH/SFTP, DB, HTTP & PR/MR inbox).",
   "homepage": "https://github.com/dev0hq/dev0",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/dev0hq/dev0/releases/download/v2.0.0/dev0-v2.0.0-windows-amd64.exe#/dev0.exe",
-      "hash": "77408d2a0ce5ef182009b9c250e319bf70d4317eaeacaba6667ae6f27d4e3a68"
+      "url": "https://github.com/dev0hq/dev0/releases/download/v3.0.0/dev0-v3.0.0-windows-amd64.exe#/dev0.exe",
+      "hash": "568e42df60e906ec88d41e81f209a4c1ac49385f120764758d74c9552d024602"
     },
     "arm64": {
-      "url": "https://github.com/dev0hq/dev0/releases/download/v2.0.0/dev0-v2.0.0-windows-arm64.exe#/dev0.exe",
-      "hash": "7361e29dd258fd7e5e6823e99d662c6f9f06fbc4a668da43e5d8af83848a0611"
+      "url": "https://github.com/dev0hq/dev0/releases/download/v3.0.0/dev0-v3.0.0-windows-arm64.exe#/dev0.exe",
+      "hash": "7f8c3c338b1848e03c9fa69a8224223dfcf890481f8df34a2c2fbbb04af562a3"
     }
   },
   "bin": "dev0.exe",
