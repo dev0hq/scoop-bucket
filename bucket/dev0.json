@@ -1,34 +1,55 @@
 {
-  "version": "3.0.0",
-  "description": "Lightweight, Docker-free local dev workbench for Windows (Nginx, PHP, MySQL, Postgres, Redis, Mailpit, SSH/SFTP, DB, HTTP & PR/MR inbox).",
+  "version": "4.0.1",
+  "description": "Lightweight, Docker-free local and remote dev workbench (native Go proxy, dev0d daemon, PHP, MySQL, Postgres, Redis, Mailpit, SSH/SFTP, HTTP & PR/MR inbox).",
   "homepage": "https://github.com/dev0hq/dev0",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/dev0hq/dev0/releases/download/v3.0.0/dev0-v3.0.0-windows-amd64.exe#/dev0.exe",
-      "hash": "568e42df60e906ec88d41e81f209a4c1ac49385f120764758d74c9552d024602"
+      "url": [
+        "https://github.com/dev0hq/dev0/releases/download/v4.0.1/dev0-v4.0.1-windows-amd64.exe#/dev0.exe",
+        "https://github.com/dev0hq/dev0/releases/download/v4.0.1/dev0d-v4.0.1-windows-amd64.exe#/dev0d.exe"
+      ],
+      "hash": [
+        "486af28ffad2612238b1d426394c424a6cc253dab40f13b2096f40f63c20410b",
+        "747563857f7ad5a325af1b648a26c8b590bfcf7fa11b62cb30a97c11d1016605"
+      ]
     },
     "arm64": {
-      "url": "https://github.com/dev0hq/dev0/releases/download/v3.0.0/dev0-v3.0.0-windows-arm64.exe#/dev0.exe",
-      "hash": "7f8c3c338b1848e03c9fa69a8224223dfcf890481f8df34a2c2fbbb04af562a3"
+      "url": [
+        "https://github.com/dev0hq/dev0/releases/download/v4.0.1/dev0-v4.0.1-windows-arm64.exe#/dev0.exe",
+        "https://github.com/dev0hq/dev0/releases/download/v4.0.1/dev0d-v4.0.1-windows-arm64.exe#/dev0d.exe"
+      ],
+      "hash": [
+        "56274632d82f0de9533bfbfdf00da753614cab24075bc3fd85b24faacd5ca4b1",
+        "b988b0cfc0e16a11162052474eccd333b2d4cb591bc16f7c3dae652b919ba334"
+      ]
     }
   },
-  "bin": "dev0.exe",
+  "bin": [
+    "dev0.exe",
+    "dev0d.exe"
+  ],
   "shortcuts": [
     [
       "dev0.exe",
       "dev0"
     ]
   ],
-  "notes": "All user data is stored in %AppData%\\dev0\\. Requires Microsoft Edge WebView2 Runtime (preinstalled on Windows 11).",
+  "notes": "Bundles both dev0.exe (desktop GUI & CLI) and dev0d.exe (per-user runtime daemon). All user data is stored in %AppData%\\dev0\\. Requires Microsoft Edge WebView2 Runtime (preinstalled on Windows 11).",
   "checkver": "github",
   "autoupdate": {
     "architecture": {
       "64bit": {
-        "url": "https://github.com/dev0hq/dev0/releases/download/v$version/dev0-v$version-windows-amd64.exe#/dev0.exe"
+        "url": [
+          "https://github.com/dev0hq/dev0/releases/download/v$version/dev0-v$version-windows-amd64.exe#/dev0.exe",
+          "https://github.com/dev0hq/dev0/releases/download/v$version/dev0d-v$version-windows-amd64.exe#/dev0d.exe"
+        ]
       },
       "arm64": {
-        "url": "https://github.com/dev0hq/dev0/releases/download/v$version/dev0-v$version-windows-arm64.exe#/dev0.exe"
+        "url": [
+          "https://github.com/dev0hq/dev0/releases/download/v$version/dev0-v$version-windows-arm64.exe#/dev0.exe",
+          "https://github.com/dev0hq/dev0/releases/download/v$version/dev0d-v$version-windows-arm64.exe#/dev0d.exe"
+        ]
       }
     },
     "hash": {
