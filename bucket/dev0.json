@@ -1,27 +1,27 @@
 {
-  "version": "11.0.0",
+  "version": "12.0.0",
   "description": "Lightweight, Docker-free local and remote dev workbench (native Go proxy, dev0d daemon, PHP, MySQL, Postgres, Redis, Mailpit, SSH/SFTP, HTTP & PR/MR inbox).",
   "homepage": "https://github.com/dev0hq/dev0",
   "license": "MIT",
   "architecture": {
     "64bit": {
       "url": [
-        "https://github.com/dev0hq/dev0/releases/download/v11.0.0/dev0-v11.0.0-windows-amd64.exe#/dev0.exe",
-        "https://github.com/dev0hq/dev0/releases/download/v11.0.0/dev0d-v11.0.0-windows-amd64.exe#/dev0d.exe"
+        "https://github.com/dev0hq/dev0/releases/download/v12.0.0/dev0-v12.0.0-windows-amd64.exe#/dev0.exe",
+        "https://github.com/dev0hq/dev0/releases/download/v12.0.0/dev0d-v12.0.0-windows-amd64.exe#/dev0d.exe"
       ],
       "hash": [
-        "51074908d5cf01491e8dbc29aa2674c988be0f52f1852cbfcd006a0921badd1d",
-        "8f2b411276a274cdef19059bfc5de364be76fd0990bbb734b219b7d4dedc1519"
+        "20518fb10ee44ad07a2323362a78768bf57a5de8f1b3f0ba3722b132934df773",
+        "e62458aea7217fb8eb50171f47f1db0a5daa86f80bf1442889df01a06eff4017"
       ]
     },
     "arm64": {
       "url": [
-        "https://github.com/dev0hq/dev0/releases/download/v11.0.0/dev0-v11.0.0-windows-arm64.exe#/dev0.exe",
-        "https://github.com/dev0hq/dev0/releases/download/v11.0.0/dev0d-v11.0.0-windows-arm64.exe#/dev0d.exe"
+        "https://github.com/dev0hq/dev0/releases/download/v12.0.0/dev0-v12.0.0-windows-arm64.exe#/dev0.exe",
+        "https://github.com/dev0hq/dev0/releases/download/v12.0.0/dev0d-v12.0.0-windows-arm64.exe#/dev0d.exe"
       ],
       "hash": [
-        "a5b17924a9c8ccdfa759480daa89b8ed6dfeae289793cad072a66c5c3c2f6617",
-        "f1b996b4a1a9a14677b58b22d2373be7721d62f34e32fbcc259124225458eea5"
+        "728755e6da5c1dcda615c69f5f8e8150234c4c4bd8585b534a2125b25f14bb8a",
+        "cab7dd075ec216af1448016e762798b5fba54372a225a06a2ea5b865c8e13895"
       ]
     }
   },
